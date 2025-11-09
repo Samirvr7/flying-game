@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden;
+  background: linear-gradient(to bottom, #87CEEB, #d0f0ff);
+  font-family: Arial, sans-serif;
+}
+
+canvas {
+  display: none;
+  border: 3px solid #333;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+#startScreen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(45deg, #ffecd2, #fcb69f);
+}
+
+#startBtn {
+  padding: 15px 30px;
+  background: #ff7b00;
+  color: white;
+  border: none;
+  font-size: 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#startBtn:hover {
+  background: #ff5500;
+}
+
+h1 {
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Crackers animation */
+@keyframes explode {
+  from { transform: scale(0); opacity: 1; }
+  to { transform: scale(1.5); opacity: 0; }
+}
+
+.cracker {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: radial-gradient(circle, yellow, red);
+  border-radius: 50%;
+  animation: explode 1s ease-out forwards;
+}
